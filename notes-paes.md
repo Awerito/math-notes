@@ -634,6 +634,133 @@ La ayuda disminuye nivel a nivel. El nivel 4 tiene el formato de la prueba.
 
 </details>
 
+## 1.9. Más práctica: porcentaje
+
+Solo porcentaje, de menos a más difícil. Todo sale de la tabla de 1.2: cada cambio es un factor.
+
+**Nivel 1: guiado**
+
+1. Calcula el 15% de \$80.000.
+    - 15% es $0{,}15$.
+2. En un curso de 32 estudiantes, 8 usan lentes. ¿Qué porcentaje usa lentes?
+    - $\dfrac{8}{32}\cdot100$.
+3. Un arriendo de \$350.000 sube 6%. ¿Cuál es el nuevo arriendo?
+    - Subir 6% es multiplicar por $1{,}06$.
+4. Unas zapatillas de \$64.000 tienen 25% de descuento. ¿Cuánto pagas?
+    - Bajar 25% es multiplicar por $0{,}75$.
+5. El 20% de un número es 36. ¿Cuál es el número?
+    - $0{,}2\cdot x=36$, despeja dividiendo.
+
+<details>
+<summary>Respuestas, nivel 1</summary>
+
+1. \$12.000, porque $0{,}15\cdot80.000$
+2. 25%, porque $\dfrac{8}{32}=0{,}25$
+3. \$371.000, porque $350.000\cdot1{,}06$
+4. \$48.000, porque $64.000\cdot0{,}75$
+5. $180$, porque $\dfrac{36}{0{,}2}$
+
+</details>
+
+**Nivel 2: una pista**
+
+6. Un pasaje pasó de \$12.000 a \$15.000. ¿En qué porcentaje subió?
+    - Variación: la diferencia dividida por el precio original.
+7. El mismo pasaje vuelve de \$15.000 a \$12.000. ¿En qué porcentaje bajó?
+    - Ahora el original es \$15.000.
+8. Un producto tiene un neto de \$42.000. ¿Cuánto cuesta con IVA?
+    - Total es neto por $1{,}19$.
+9. Después de subir 12%, un producto cuesta \$22.400. ¿Cuánto costaba antes?
+    - Para volver al original se divide por el factor.
+10. Un precio baja 10% y después baja otro 10%. ¿En qué porcentaje bajó en total?
+    - Multiplica los factores, no sumes los porcentajes.
+
+<details>
+<summary>Respuestas, nivel 2</summary>
+
+6. 25%, porque $\dfrac{3.000}{12.000}=0{,}25$
+7. 20%, porque $\dfrac{3.000}{15.000}=0{,}2$, la misma diferencia sobre una base más grande da un porcentaje menor
+8. \$49.980, porque $42.000\cdot1{,}19$
+9. \$20.000, porque $\dfrac{22.400}{1{,}12}$
+10. Bajó 19%, porque $0{,}9\cdot0{,}9=0{,}81$, no 20%
+
+</details>
+
+**Nivel 3: una palabra**
+
+11. El 40% de un curso son hombres y el 25% de los hombres juega ajedrez. ¿Qué porcentaje del curso son hombres que juegan ajedrez? (multiplicar)
+12. Un sueldo de \$800.000 sube 5% en marzo y otro 5% en septiembre. ¿Cuál es el sueldo final? (factores)
+13. Una oferta dice "lleva 3, paga 2". ¿Qué porcentaje de descuento es sobre el precio de los 3? (fracción)
+14. $a$ es 25% mayor que $b$. ¿En qué porcentaje $b$ es menor que $a$? (dividir)
+15. Una boleta de \$23.800 incluye IVA. ¿Cuánto es el IVA? (neto)
+
+<details>
+<summary>Respuestas, nivel 3</summary>
+
+11. 10%, porque $0{,}4\cdot0{,}25=0{,}1$
+12. \$882.000, porque $800.000\cdot1{,}05^2=800.000\cdot1{,}1025$, no \$880.000
+13. Cerca de 33,3%, porque pagas $\dfrac23$ y te descuentan $\dfrac13$
+14. 20%, porque $b=\dfrac{a}{1{,}25}=0{,}8a$, no 25%
+15. \$3.800, porque el neto es $\dfrac{23.800}{1{,}19}=20.000$ y el IVA es $23.800-20.000$
+
+</details>
+
+**Nivel 4: sin ayuda, estilo PAES**
+
+16. En una encuesta a 250 personas, el 38% prefiere té. ¿Cuántas personas no prefieren té?
+
+    A) 95
+    B) 112
+    C) 155
+    D) 212
+
+17. Con 20% de descuento, un artículo cuesta \$36.000. ¿Cuánto dinero se ahorró con el descuento?
+
+    A) \$7.200
+    B) \$9.000
+    C) \$43.200
+    D) \$45.000
+
+18. Para sacar el IVA de una boleta de \$119.000, una persona multiplica 119.000 por 0,19. ¿Por cuánto se equivoca respecto del IVA real?
+
+    A) \$0
+    B) \$3.610
+    C) \$19.000
+    D) \$22.610
+
+19. En enero una tienda vendió 400 unidades, 30% de ellas por internet. En febrero vendió 500 unidades, 40% por internet. ¿En qué porcentaje aumentaron las ventas por internet de enero a febrero?
+
+    A) 10%
+    B) 25%
+    C) 40%
+    D) Cerca de 66,7%
+
+20. En una sala, el 60% de las personas son mujeres. Llegan 10 hombres y ahora los hombres son el 50%. ¿Cuántas personas había al principio?
+
+    A) 20
+    B) 30
+    C) 50
+    D) 60
+
+21. Un precio sube $p\%$ y después baja $p\%$, y termina 4% más barato que el original. ¿Cuánto vale $p$?
+
+    A) 2
+    B) 4
+    C) 8
+    D) 20
+
+<details>
+<summary>Respuestas, nivel 4</summary>
+
+16. C, no prefieren té el 62%: $0{,}62\cdot250=155$, la A es el 38%
+17. B, el precio original es $\dfrac{36.000}{0{,}8}=45.000$ y se ahorró $45.000-36.000$, la A calcula el 20% sobre el precio con descuento
+18. B, calcula $119.000\cdot0{,}19=22.610$, pero el IVA real es $119.000-\dfrac{119.000}{1{,}19}=19.000$, la diferencia es \$3.610
+19. D, por internet pasó de $120$ a $200$ unidades, subió $\dfrac{80}{120}\approx0{,}667$. La A es la resta de los porcentajes (10 puntos porcentuales, no 10%), la B es el aumento de las ventas totales
+20. C, con $x$ personas hay $0{,}6x$ mujeres y $0{,}4x$ hombres, y al llegar 10 hombres los dos grupos se igualan: $0{,}4x+10=0{,}6x$, $x=50$. Comprobación: 30 mujeres y 20 hombres, después 30 y 30
+21. D, el factor total es $(1+q)(1-q)=1-q^2=0{,}96$ con $q=\dfrac{p}{100}$, así que $q^2=0{,}04$, $q=0{,}2$. Es el ejemplo resuelto del televisor en 1.2
+
+</details>
+
 </details>
 
 ---
@@ -3278,6 +3405,162 @@ La ayuda baja nivel a nivel.
 15. A, $z$ va de $-1$ a $2$: $0{,}977-(1-0{,}841)=0{,}818$
 16. A, $\dfrac{\binom43}{\binom93}=\dfrac{4}{84}=\dfrac{1}{21}$
 17. A, sumar una constante no cambia la dispersión, $\sigma=\sqrt{1{,}44}=1{,}2$, el promedio sí sube 0,3
+
+</details>
+
+## 5.13. Más práctica: estadística y probabilidad
+
+De menos a más difícil, con la misma escala de ayuda. Lo marcado (M2) es solo para Matemática 2.
+
+**Nivel 1: guiado**
+
+1. Las notas de Sofía son 4,5; 5,0; 6,2; 3,8 y 5,5. Calcula su promedio.
+    - Suma las cinco notas y divide por 5.
+2. Calcula la mediana de 7, 2, 9, 4, 4, 10.
+    - Ordena primero. La mediana es $P_{50}$: posición $\dfrac{50\cdot6}{100}=3$.
+    - Posición entera: promedio del dato en esa posición y el siguiente.
+3. Se lanza un dado común. ¿Cuál es la probabilidad de obtener un número primo?
+    - Los primos del dado son 2, 3 y 5.
+4. Se preguntó a 40 personas cuántos libros leyeron este año: 6 leyeron 0, 14 leyeron 1, 12 leyeron 2 y 8 leyeron 3. ¿Cuántas leyeron a lo más 2 libros? ¿Qué porcentaje leyó exactamente 3?
+    - "A lo más 2" es 0, 1 o 2: frecuencia acumulada.
+    - Porcentaje: $\dfrac{f}{n}\cdot100$.
+5. De 120 estudiantes, 30 prefieren básquetbol. ¿Qué ángulo le corresponde a básquetbol en un gráfico circular?
+    - Ángulo $=f_r\cdot360^\circ$.
+
+<details>
+<summary>Respuestas, nivel 1</summary>
+
+1. $5{,}0$, porque $\dfrac{25{,}0}{5}$
+2. $5{,}5$, ordenados quedan 2, 4, 4, 7, 9, 10 y el 3.º y 4.º dato son 4 y 7: $\dfrac{4+7}{2}$
+3. $\dfrac36=\dfrac12$
+4. 32 personas, porque $6+14+12$, y 20%, porque $\dfrac{8}{40}=0{,}2$
+5. $90^\circ$, porque $\dfrac{30}{120}\cdot360^\circ=0{,}25\cdot360^\circ$
+
+</details>
+
+**Nivel 2: una pista**
+
+6. Tomás tiene promedio 5,5 en 4 pruebas. ¿Qué nota necesita en la quinta para que su promedio quede en 5,8?
+    - Trabaja con sumas: con 5 notas y promedio 5,8 la suma debe ser $5\cdot5{,}8$.
+7. Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que la suma sea 7?
+    - Hay 36 casos posibles. Anota los pares que suman 7.
+8. Los datos ordenados son 12, 15, 15, 18, 20, 21, 24, 26, 30, 31, 35. Calcula $Q_1$, $Q_2$, $Q_3$ y el rango intercuartil.
+    - Con 11 datos ninguna posición es entera, todas suben al entero siguiente.
+9. Una urna tiene 5 bolitas rojas y 3 azules. Se sacan dos, devolviendo la primera. ¿Cuál es la probabilidad de que las dos sean azules?
+    - Con reposición la segunda extracción es igual a la primera: multiplica.
+10. La misma urna, pero ahora sin devolver la primera. ¿Cuál es la probabilidad de que las dos sean azules?
+    - En la segunda quedan 2 azules de 7.
+11. Se lanza una moneda tres veces. ¿Cuál es la probabilidad de obtener al menos una cara?
+    - Complemento: "ninguna cara" es sello-sello-sello.
+
+<details>
+<summary>Respuestas, nivel 2</summary>
+
+6. $7{,}0$, la suma debe ser $29$ y lleva $4\cdot5{,}5=22$
+7. $\dfrac{6}{36}=\dfrac16$, los pares (1,6), (2,5), (3,4), (4,3), (5,2), (6,1)
+8. $Q_1=15$ (posición 2,75 sube a la 3.ª), $Q_2=21$ (5,5 sube a la 6.ª), $Q_3=30$ (8,25 sube a la 9.ª), rango intercuartil $30-15=15$
+9. $\dfrac38\cdot\dfrac38=\dfrac{9}{64}$
+10. $\dfrac38\cdot\dfrac27=\dfrac{6}{56}=\dfrac{3}{28}$
+11. $1-\left(\dfrac12\right)^3=\dfrac78$
+
+</details>
+
+**Nivel 3: una palabra**
+
+12. En un curso de 30 estudiantes, 18 tienen perro, 12 tienen gato y 5 tienen ambos. Si se elige uno al azar, ¿cuál es la probabilidad de que tenga perro o gato? (aditiva)
+13. El promedio de 10 datos es 8. Se agrega un dato que vale 19. ¿Cuál es el nuevo promedio? (sumas)
+14. En una lista ordenada de 40 datos, ¿qué dato o datos determinan $P_{35}$? ¿Y $P_{12}$? (posición)
+15. El 70% de los días Ana va al colegio en bus y el resto en metro. En bus llega tarde el 20% de las veces y en metro el 10%. ¿Cuál es la probabilidad de que un día cualquiera llegue tarde? (árbol)
+16. (M2) Resultados de 200 estudiantes en una prueba:
+
+    | | Aprobó | Reprobó | Total |
+    |---|---|---|---|
+    | 3.° medio | 72 | 18 | 90 |
+    | 4.° medio | 88 | 22 | 110 |
+    | Total | 160 | 40 | 200 |
+
+    Si se elige al azar un estudiante que reprobó, ¿cuál es la probabilidad de que sea de 4.° medio? (columna)
+17. (M2) ¿Cuántas claves de 3 dígitos distintos se pueden formar con los dígitos del 1 al 5? (orden)
+
+<details>
+<summary>Respuestas, nivel 3</summary>
+
+12. $\dfrac{18+12-5}{30}=\dfrac{25}{30}=\dfrac56$, los 5 con ambos se contaron dos veces
+13. $9$, la suma pasa de $80$ a $99$ y hay 11 datos: $\dfrac{99}{11}$
+14. $P_{35}$: posición $\dfrac{35\cdot40}{100}=14$, entera, es el promedio del 14.º y el 15.º dato. $P_{12}$: posición $4{,}8$, sube, es el 5.º dato
+15. $0{,}17$, porque $0{,}7\cdot0{,}2+0{,}3\cdot0{,}1=0{,}14+0{,}03$
+16. $\dfrac{22}{40}=\dfrac{11}{20}=0{,}55$, solo cuenta la columna "Reprobó"
+17. $60$, porque $5\cdot4\cdot3$, la clave 123 es distinta de 321
+
+</details>
+
+**Nivel 4: sin ayuda, estilo PAES**
+
+18. La tabla muestra los goles por partido de un equipo en 20 partidos:
+
+    | Goles | 0 | 1 | 2 | 3 |
+    |---|---|---|---|---|
+    | Partidos | 3 | 7 | 6 | 4 |
+
+    ¿Cuál afirmación es verdadera?
+
+    A) El promedio es 1,5 goles por partido
+    B) La mediana es 1,5 goles
+    C) En el 35% de los partidos hubo 2 o más goles
+    D) En 10 partidos hubo exactamente 1 gol
+
+19. Las edades de los 200 socios de un club se resumen en un diagrama de cajón con mínimo 15, $Q_1=22$, $Q_2=30$, $Q_3=41$ y máximo 60 años. ¿Aproximadamente cuántos socios tienen más de 22 años?
+
+    A) 50
+    B) 100
+    C) 150
+    D) 178
+
+20. Se lanzan dos dados comunes. ¿Cuál es la probabilidad de que el producto de los números sea par?
+
+    A) $\dfrac12$
+    B) $\dfrac14$
+    C) $\dfrac34$
+    D) $\dfrac23$
+
+21. Un curso de 30 estudiantes tiene promedio 5,0. Se retiran 5 estudiantes cuyo promedio era 3,8. ¿Cuál es el promedio de los 25 que quedan?
+
+    A) 4,40
+    B) 5,12
+    C) 5,24
+    D) 6,20
+
+22. Una bolsa tiene 4 bolitas blancas y 2 negras. Se sacan dos sin reposición. ¿Cuál es la probabilidad de sacar exactamente una negra?
+
+    A) $\dfrac{4}{15}$
+    B) $\dfrac{8}{15}$
+    C) $\dfrac49$
+    D) $\dfrac{1}{15}$
+
+23. (M2) En un colegio el 60% de los estudiantes son mujeres. Usan lentes el 30% de las mujeres y el 20% de los hombres. Si se elige al azar un estudiante que usa lentes, ¿cuál es la probabilidad de que sea mujer?
+
+    A) $0{,}18$
+    B) $0{,}30$
+    C) $\dfrac{9}{13}$
+    D) $0{,}60$
+
+24. (M2) En un grupo de 6 hombres y 4 mujeres se elige al azar una comisión de 3 personas. ¿Cuál es la probabilidad de que tenga exactamente 2 mujeres?
+
+    A) $\dfrac{3}{10}$
+    B) $\dfrac15$
+    C) $\dfrac25$
+    D) $\dfrac{1}{30}$
+
+<details>
+<summary>Respuestas, nivel 4</summary>
+
+18. B, la mediana es el promedio del 10.º y el 11.º dato, que son 1 y 2. La A es falsa, el promedio es $\dfrac{31}{20}=1{,}55$. La C es falsa, son $\dfrac{10}{20}=50\%$. La D confunde la frecuencia acumulada (10) con la frecuencia (7)
+19. C, sobre $Q_1$ queda el 75%: $0{,}75\cdot200=150$
+20. C, el producto es impar solo si los dos son impares, $\dfrac{3\cdot3}{36}=\dfrac14$, y el complemento es $\dfrac34$. La B es justamente ese complemento
+21. C, la suma total es $30\cdot5=150$ y los que se van suman $5\cdot3{,}8=19$, quedan $\dfrac{131}{25}=5{,}24$
+22. B, blanca-negra $\dfrac46\cdot\dfrac25=\dfrac{8}{30}$ más negra-blanca $\dfrac26\cdot\dfrac45=\dfrac{8}{30}$, total $\dfrac{16}{30}$. La A cuenta una sola rama y la C es con reposición
+23. C, mujer con lentes $0{,}6\cdot0{,}3=0{,}18$, hombre con lentes $0{,}4\cdot0{,}2=0{,}08$, entonces $\dfrac{0{,}18}{0{,}26}=\dfrac{9}{13}$. La A olvida dividir por los que usan lentes
+24. A, $\dfrac{\binom42\binom61}{\binom{10}{3}}=\dfrac{6\cdot6}{120}=\dfrac{3}{10}$
 
 </details>
 
