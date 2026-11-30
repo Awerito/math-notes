@@ -21,9 +21,9 @@ Operar y comparar enteros, fracciones, porcentajes, potencias y raíces. En M2 s
 | Operación | Regla |
 |---|---|
 | Suma de fracciones | Igualar denominadores: $\dfrac{a}{b}+\dfrac{c}{d}=\dfrac{ad+bc}{bd}$ |
-| Producto | Numerador por numerador, denominador por denominador |
+| Producto | Numerador por numerador, denominador por denominador: $\dfrac23\cdot\dfrac45=\dfrac{8}{15}$ |
 | División | Multiplicar por el inverso: $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$ |
-| Comparar | Igualar denominadores, o pasar a decimal |
+| Comparar | Igualar denominadores, o pasar a decimal: $\dfrac34=\dfrac{21}{28}$ y $\dfrac57=\dfrac{20}{28}$, así que $\dfrac34>\dfrac57$ |
 | Decimal periódico | $0{,}\overline{ab}=\dfrac{ab}{99}$ |
 | Decimal semiperiódico | $0{,}a\overline{b}=\dfrac{ab-a}{90}$: todo menos lo que no se repite, sobre un 9 por cifra periódica y un 0 por cifra no periódica |
 
@@ -92,10 +92,10 @@ La idea que resuelve todo: **un cambio porcentual es una multiplicación por un 
 | $p\%$ de $x$ | $\dfrac{p}{100}\cdot x$ |
 | Subir $p\%$ | $x\cdot\left(1+\dfrac{p}{100}\right)$, subir 19% es multiplicar por $1{,}19$ |
 | Bajar $p\%$ | $x\cdot\left(1-\dfrac{p}{100}\right)$, bajar 30% es multiplicar por $0{,}7$ |
-| Cambios sucesivos | Multiplicar los factores |
+| Cambios sucesivos | Multiplicar los factores: subir 10% y después bajar 20% es $x\cdot1{,}1\cdot0{,}8=x\cdot0{,}88$, termina 12% más barato |
 | Qué porcentaje es $a$ de $b$ | $\dfrac{a}{b}\cdot100$ |
 | Variación porcentual | $\dfrac{\text{nuevo}-\text{original}}{\text{original}}\cdot100$ |
-| Volver al original | Dividir por el factor |
+| Volver al original | Dividir por el factor: si con 15% de descuento pagaste \$34.000, el precio original es $\dfrac{34.000}{0{,}85}=40.000$ |
 
 El IVA en Chile es 19%: $\text{total}=\text{neto}\cdot1{,}19$, y por lo tanto $\text{neto}=\dfrac{\text{total}}{1{,}19}$.
 
@@ -761,6 +761,64 @@ Solo porcentaje, de menos a más difícil. Todo sale de la tabla de 1.2: cada ca
 
 </details>
 
+## 1.10. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| Número natural | Los que sirven para contar | $1,\ 2,\ 3,\ \dots$ |
+| Número entero | Los naturales, el 0 y los negativos | $-3$, $0$, $7$ |
+| Número racional | El que se escribe como fracción de dos enteros, con denominador distinto de 0 | $\dfrac34$, $-2=\dfrac{-2}{1}$, $0{,}\overline{3}=\dfrac13$ |
+| Número irracional | Decimal infinito que no se repite, no se puede escribir como fracción | $\sqrt2=1{,}4142\dots$, $\pi$ |
+| Número real | Racionales e irracionales juntos: todos los puntos de la recta numérica | $-1$, $\dfrac12$, $\sqrt3$ |
+| Suma, diferencia | El resultado de sumar y el de restar | La suma de 9 y 4 es 13, la diferencia es 5 |
+| Producto, factor | El producto es el resultado de multiplicar, los factores son los números que se multiplican | En $3\cdot5=15$ el producto es 15 y los factores son 3 y 5 |
+| Cociente | El resultado de dividir | El cociente entre 12 y 4 es 3 |
+| $\cdot$ y $:$ | Los signos de multiplicar y dividir que usa la prueba | $3\cdot4=12$, $12:4=3$ |
+| Doble, triple, mitad | Multiplicar por 2, por 3, dividir por 2 | El doble de 6 es 12, la mitad es 3 |
+| Numerador | El número de arriba de una fracción: cuántas partes se toman | En $\dfrac34$ es 3 |
+| Denominador | El número de abajo: en cuántas partes iguales se divide el entero | En $\dfrac34$ es 4 |
+| Simplificar | Dividir numerador y denominador por el mismo número | $\dfrac68=\dfrac{6:2}{8:2}=\dfrac34$ |
+| Amplificar | Multiplicar numerador y denominador por el mismo número | $\dfrac34=\dfrac{3\cdot7}{4\cdot7}=\dfrac{21}{28}$ |
+| Fracción irreducible | La que ya no se puede simplificar más | $\dfrac34$ es irreducible, $\dfrac68$ no |
+| Inverso multiplicativo (recíproco) | La fracción dada vuelta, multiplicada por la original da 1 | El inverso de $\dfrac23$ es $\dfrac32$ |
+| Opuesto (inverso aditivo) | El mismo número con el signo cambiado | El opuesto de 5 es $-5$ |
+| Mínimo común múltiplo (mcm) | El menor número que es múltiplo de todos los dados, sirve de denominador común | El mcm de 4 y 6 es 12 |
+| Valor absoluto $\lvert x\rvert$ | La distancia del número al 0, nunca es negativa | $\lvert-5\rvert=5$ y $\lvert5\rvert=5$ |
+| Decimal periódico | Sus cifras se repiten desde la coma. La parte que se repite es el período y se marca con una raya arriba | $0{,}\overline{36}=0{,}3636\dots$ |
+| Decimal semiperiódico | Tiene cifras que no se repiten (el anteperíodo) antes del período | $0{,}4\overline{5}=0{,}4555\dots$, el anteperíodo es 4 |
+| PAPOMUDAS | El orden de las operaciones: paréntesis, potencias, multiplicación y división, adición y sustracción | $2+3\cdot4=14$, no 20 |
+| $\approx$ | "Aproximadamente igual a" | $\sqrt2\approx1{,}41$ |
+| $\neq$ | "Distinto de" | $3\neq5$ |
+| Porcentaje $p\%$ | $p$ partes de cada 100 | $25\%=\dfrac{25}{100}=0{,}25$ |
+| Factor (en porcentajes) | El número por el que se multiplica para aplicar un cambio porcentual | Subir 19% es multiplicar por el factor $1{,}19$ |
+| Variación porcentual | En qué porcentaje cambió algo respecto de su valor original | De \$12.000 a \$15.000 la variación es 25% |
+| Punto porcentual | La resta entre dos porcentajes | De 30% a 40% son 10 puntos porcentuales, pero un aumento de 33,3% |
+| IVA | Impuesto de 19% que se suma al precio neto | Neto \$50.000, IVA \$9.500, total \$59.500 |
+| Neto y total | Neto es el precio sin IVA, total es con IVA | $\text{total}=\text{neto}\cdot1{,}19$ |
+| Potencia $a^n$ | Multiplicar $a$ por sí mismo $n$ veces | $2^3=2\cdot2\cdot2=8$ |
+| Base | El número que se multiplica en una potencia, el de abajo | En $2^3$ es 2 |
+| Exponente | Cuántas veces se multiplica la base, el número chico de arriba | En $2^3$ es 3 |
+| Al cuadrado, al cubo | Exponente 2 y exponente 3 | $5^2=25$ se lee "5 al cuadrado" |
+| Notación científica | Un número entre 1 y 10 multiplicado por una potencia de 10 | $3.200=3{,}2\cdot10^3$ |
+| Raíz $\sqrt[n]{a}$ | El número que elevado a $n$ da $a$ | $\sqrt[3]{8}=2$ porque $2^3=8$ |
+| Índice | El número chico de la raíz, si no aparece es 2 | En $\sqrt[3]{8}$ es 3, en $\sqrt9$ es 2 |
+| Radicando (cantidad subradical) | Lo que está dentro de la raíz | En $\sqrt{72}$ es 72 |
+| Racionalizar | Quitar la raíz del denominador | $\dfrac{3}{\sqrt6}=\dfrac{3\sqrt6}{6}$ |
+| Conjugado | La misma expresión con el signo del medio cambiado | El conjugado de $\sqrt5-2$ es $\sqrt5+2$ |
+| Contraejemplo | Un caso concreto que muestra que una afirmación general es falsa | $\sqrt2\cdot\sqrt8=4$ muestra que irracional por irracional no siempre es irracional |
+| Capital $C$ | El dinero inicial que se presta o se ahorra | Pides \$1.000.000 |
+| Tasa de interés $i$ | El porcentaje que se cobra o se gana por período, escrito como decimal | 2% mensual es $i=0{,}02$ |
+| Período $n$ | Cuántas veces se aplica la tasa: meses, años | 2 años con tasa anual es $n=2$ |
+| Interés | Lo que se paga o se gana además del capital | Pides \$1.000.000 y pagas \$1.040.400, el interés es \$40.400 |
+| Interés simple y compuesto | Simple: la tasa se aplica siempre al capital inicial. Compuesto: se aplica a lo acumulado | \$100.000 al 10% anual por 2 años: simple da \$120.000, compuesto \$121.000 |
+| Cuota | Cada uno de los pagos iguales de un crédito | 12 cuotas de \$90.000 |
+| Pie | La parte del precio que se paga al contado, el resto es el crédito | Casa de 3.000 UF con 20% de pie, crédito de 2.400 UF |
+| UF | Unidad de Fomento, unidad de valor que se reajusta con la inflación, se usa en créditos hipotecarios | Una casa de 3.000 UF |
+| Logaritmo $\log_b a$ | El exponente al que hay que elevar la base $b$ para obtener $a$ | $\log_2 8=3$ porque $2^3=8$ |
+| Argumento | El número al que se le saca el logaritmo, debe ser positivo | En $\log_2 8$ es 8 |
+| $\log$ sin base | Logaritmo en base 10 | $\log1000=3$ |
+| $\iff$ | "Si y solo si": las dos cosas dicen lo mismo | $\log_2 8=3\iff2^3=8$ |
+
 </details>
 
 ---
@@ -1161,9 +1219,9 @@ Los tres métodos dan lo mismo. Elige el que menos cuentas te cueste:
 
 | Método | Úsalo cuando | Idea |
 |---|---|---|
-| Sustitución | Una incógnita tiene coeficiente 1 | Despeja esa y reemplázala en la otra ecuación |
-| Igualación | Ambas ecuaciones ya están despejadas para la misma letra | Iguala los dos despejes |
-| Reducción | En cualquier otro caso | Multiplica para que una letra tenga coeficientes opuestos y suma |
+| Sustitución | Una incógnita tiene coeficiente 1 | Despeja esa y reemplázala en la otra ecuación: de $x+2y=7$ sale $x=7-2y$ |
+| Igualación | Ambas ecuaciones ya están despejadas para la misma letra | Iguala los dos despejes: $y=2x+1$ e $y=-x+7$ dan $2x+1=-x+7$ |
+| Reducción | En cualquier otro caso | Multiplica para que una letra tenga coeficientes opuestos y suma: en $x+2y=5$ y $3x-y=1$, la segunda por 2 es $6x-2y=2$, y al sumar queda $7x=7$ |
 
 ::: flow
 **Ejemplo resuelto: reducción**
@@ -1435,6 +1493,46 @@ Son la misma recta $y=2x-3$: cualquier punto de ella sirve, por ejemplo $(0,-3)$
 18. B. Una ecuación cuenta vehículos y la otra ruedas, 4 por auto y 2 por moto. Resolviendo hay 20 autos y 10 motos
 
 </details>
+
+## 2.8. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| Incógnita (variable) | Letra que representa un número que no conoces | En $2x+3=11$ la incógnita es $x$ |
+| Expresión algebraica | Números y letras unidos por operaciones | $3x^2-5x+2$ |
+| Término | Cada parte de una expresión separada por $+$ o $-$ | $3x^2-5x+2$ tiene 3 términos |
+| Coeficiente | El número que multiplica a la letra | En $-5x$ es $-5$ |
+| Parte literal | Las letras con sus exponentes | En $-5x^2y$ es $x^2y$ |
+| Términos semejantes | Términos con la misma parte literal, solo esos se pueden sumar | $3x+5x=8x$, pero $3x+5x^2$ no se junta |
+| Término libre (constante) | El término que no tiene letra | En $x^2-5x+6$ es 6 |
+| Monomio, binomio, trinomio | Expresión de 1, 2 o 3 términos | $4x$, $\ x+3$, $\ x^2+2x+1$ |
+| Grado | El mayor exponente de la incógnita | $x^2-5x+6$ es de grado 2 |
+| Desarrollar | Pasar de producto a suma multiplicando todo | $(x+2)(x+3)=x^2+5x+6$ |
+| Factorizar | Pasar de suma a producto | $x^2-9=(x+3)(x-3)$ |
+| Factor común | Lo que se repite en todos los términos y sale fuera del paréntesis | $6x+9=3(2x+3)$ |
+| Productos notables | Multiplicaciones que siempre dan lo mismo y se usan de memoria | $(a+b)^2=a^2+2ab+b^2$ |
+| Doble producto | El término del medio de un cuadrado de binomio, $2ab$ | En $(x+3)^2=x^2+6x+9$ es $6x$ |
+| Fracción algebraica | Fracción con letras, se simplifica factorizando | $\dfrac{x^2-9}{x+3}=\dfrac{(x+3)(x-3)}{x+3}=x-3$ |
+| Ecuación | Igualdad con una incógnita, se cumple solo para algunos valores | $2x+3=11$ |
+| Solución (raíz) | El valor que hace verdadera la ecuación | $x=4$ en $2x+3=11$ |
+| Despejar | Dejar la incógnita sola a un lado | $2x=8\Rightarrow x=4$ |
+| Verificar | Reemplazar la solución en la ecuación original para comprobarla | $2\cdot4+3=11$, se cumple |
+| $\Rightarrow$ | "Entonces", "implica" | $2x=8\Rightarrow x=4$ |
+| Planteo | Traducir un enunciado a una ecuación | "El doble de un número más 3 es 11" es $2x+3=11$ |
+| Números consecutivos | Enteros que van uno después del otro | $x$, $x+1$, $x+2$ |
+| Par, impar | Par es múltiplo de 2, impar no lo es | $2n$ es par, $2n+1$ es impar |
+| Razón | Comparación de dos cantidades dividiéndolas | La razón entre 6 y 3 es $\dfrac63=2$ |
+| Proporción | Igualdad de dos razones | $\dfrac23=\dfrac46$ |
+| Constante de proporcionalidad $k$ | El valor que se mantiene fijo: el cociente en la directa, el producto en la inversa | 2 kg cuestan \$3.000, $k=1.500$ pesos por kilo |
+| Proporcionalidad directa e inversa | Directa: si una se duplica la otra también. Inversa: si una se duplica la otra se reduce a la mitad | Kilos y precio es directa, obreros y días es inversa |
+| Inecuación | Desigualdad con una incógnita | $3x-2<7$ |
+| $<$, $\le$, $>$, $\ge$ | Menor que, menor o igual que, mayor que, mayor o igual que | $x\le3$ incluye al 3, $x<3$ no |
+| Intervalo | Todos los números entre dos extremos | $]2,5]$ son los mayores que 2 y hasta 5 |
+| Abierto y cerrado | Abierto no incluye el extremo (corchete hacia afuera), cerrado sí lo incluye (corchete hacia adentro) | En $]2,5]$ el 2 queda fuera y el 5 dentro |
+| $\infty$ (infinito) | Sin límite, no es un número, siempre va con corchete abierto | $x>2$ es $]2,+\infty[$ |
+| Conjunto solución | Todos los valores que cumplen la inecuación | $3x-2<7$ tiene conjunto solución $]-\infty,3[$ |
+| Sistema de ecuaciones | Dos ecuaciones con dos incógnitas que se cumplen a la vez | $x+y=10$ y $x-y=2$ |
+| Solución del sistema | El par de valores que cumple las dos ecuaciones | $x=6$, $y=4$ |
 
 </details>
 
@@ -2028,6 +2126,47 @@ La ayuda disminuye nivel a nivel.
 19. B. Período $\dfrac{2\pi}{\pi/10}=20$, máximo $20+18=38$
 
 </details>
+
+## 3.9. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| Función $f(x)$ | Regla que a cada $x$ le asigna un único valor. $f(x)$ se lee "f de x" | $f(x)=2x+1$ |
+| Evaluar | Reemplazar $x$ por un número | $f(3)=2\cdot3+1=7$ |
+| Variable independiente y dependiente | $x$ es la que eliges, $y=f(x)$ es la que resulta | En una tarifa, $x$ son los minutos e $y$ el precio |
+| Plano cartesiano | Dos ejes perpendiculares: $X$ horizontal, $Y$ vertical | El punto $(3,-2)$ está 3 a la derecha y 2 abajo |
+| Origen | El punto donde se cruzan los ejes | $(0,0)$ |
+| Par ordenado (coordenadas) | Un punto escrito $(x,y)$: primero lo horizontal, después lo vertical | $(3,-2)$ y $(-2,3)$ son puntos distintos |
+| Dominio | Los valores de $x$ que se pueden usar | $\log x$ tiene dominio $]0,+\infty[$ |
+| Recorrido | Los valores que toma $f(x)$ | $x^2$ tiene recorrido $[0,+\infty[$ |
+| Gráfico | El dibujo de todos los puntos $(x,f(x))$ | El de $f(x)=2x+1$ es una recta |
+| Pendiente $m$ | Cuánto cambia $y$ cuando $x$ aumenta en 1 | En $y=3x+2$ es 3 |
+| Coeficiente de posición $n$ | Donde la recta corta el eje $Y$ | En $y=3x+2$ es 2 |
+| Función lineal y afín | Lineal: $f(x)=mx$, pasa por el origen. Afín: $f(x)=mx+n$ con $n\neq0$ | $3x$ es lineal, $3x+2$ es afín |
+| Función constante | Siempre da el mismo valor, su gráfico es una recta horizontal | $f(x)=4$ |
+| Ecuación de segundo grado (cuadrática) | $ax^2+bx+c=0$ con $a\neq0$. $a$, $b$ y $c$ son sus coeficientes | En $2x^2-3x+1=0$: $a=2$, $b=-3$, $c=1$ |
+| $\pm$ | "Más o menos": da dos resultados, uno sumando y otro restando | $x=\pm3$ es $x=3$ o $x=-3$ |
+| Discriminante $\Delta$ (delta) | $\Delta=b^2-4ac$, lo que va dentro de la raíz en la fórmula general. Dice cuántas soluciones hay | En $x^2-5x+6=0$: $\Delta=25-24=1>0$, hay dos soluciones |
+| Ceros (raíces) de una función | Los $x$ donde $f(x)=0$, donde el gráfico corta el eje $X$ | $x^2-5x+6$ tiene ceros 2 y 3 |
+| Parábola | El gráfico de una función cuadrática $f(x)=ax^2+bx+c$ | El gráfico de $x^2$, con forma de U |
+| Vértice $(x_v,y_v)$ | El punto más alto o más bajo de la parábola | $x^2-4x+3$ tiene vértice $(2,-1)$ |
+| Eje de simetría | Recta vertical que pasa por el vértice y parte la parábola en dos mitades iguales | En $x^2-4x+3$ es $x=2$ |
+| Concavidad | Hacia dónde abre la parábola: arriba si $a>0$, abajo si $a<0$ | $-x^2+1$ abre hacia abajo |
+| Máximo y mínimo | El mayor y el menor valor que alcanza la función | $-x^2+1$ tiene máximo 1, en $x=0$ |
+| Óptimo | El máximo o el mínimo que pide el problema | El área más grande posible de un corral |
+| Traslación de un gráfico | Moverlo sin deformarlo | $(x-5)^2$ es $x^2$ movida 5 a la derecha |
+| Función potencia | $f(x)=ax^n$ | $f(x)=2x^3$ |
+| Función exponencial | $f(t)=a\cdot b^t$, la variable está en el exponente | $100\cdot2^t$: 100 bacterias que se duplican cada hora |
+| Valor inicial | El valor cuando $t=0$ | En $100\cdot2^t$ es 100 |
+| Factor de crecimiento | La base $b$: por cuánto se multiplica en cada período | Crecer 20% por año es $b=1{,}2$ |
+| Función logarítmica | $g(x)=\log_b x$, la inversa de la exponencial | $\log_2 8=3$ |
+| Función inversa | La que deshace lo que hace la otra | $2^3=8$ y $\log_2 8=3$ |
+| Asíntota | Recta a la que el gráfico se acerca cada vez más sin tocarla | $2^x$ se acerca al eje $X$ hacia la izquierda |
+| Seno y coseno ($\operatorname{sen}$, $\cos$) | Funciones que oscilan entre $-1$ y $1$ y se repiten | $\operatorname{sen}90^\circ=1$ |
+| Radián | Otra unidad para medir ángulos: $180^\circ$ son $\pi$ radianes | $90^\circ=\dfrac{\pi}{2}$ |
+| Amplitud | Cuánto sube y baja respecto de la línea central, $\lvert a\rvert$ | $3\operatorname{sen}x$ tiene amplitud 3 |
+| Período | Lo que tarda en repetirse, $\dfrac{2\pi}{b}$ | $\operatorname{sen}(2x)$ tiene período $\pi$ |
+| Línea central | El valor alrededor del cual oscila, $d$ | $\operatorname{sen}x+5$ oscila alrededor de 5 |
 
 </details>
 
@@ -2755,6 +2894,55 @@ La ayuda disminuye nivel a nivel. En el nivel 4 las preguntas M1 tienen 4 altern
 
 </details>
 
+## 4.12. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| Ángulo recto, agudo, obtuso | Recto mide $90^\circ$, agudo menos de $90^\circ$, obtuso entre $90^\circ$ y $180^\circ$ | La esquina de una hoja es un ángulo recto |
+| Perpendicular $\perp$ | Que forma un ángulo recto | Los ejes $X$ e $Y$ son perpendiculares |
+| Paralelas | Rectas que nunca se cortan | Los rieles de una línea de tren |
+| Triángulo rectángulo | Triángulo con un ángulo recto | El de lados 3, 4 y 5 |
+| Hipotenusa | El lado opuesto al ángulo recto, el más largo | En el de lados 3, 4 y 5 es 5 |
+| Catetos | Los dos lados que forman el ángulo recto | En el de lados 3, 4 y 5 son 3 y 4 |
+| Trío pitagórico | Tres enteros que cumplen $a^2+b^2=c^2$ | $5,12,13$: $25+144=169$ |
+| Isósceles, equilátero | Isósceles tiene dos lados iguales, equilátero tiene los tres iguales | Lados 5, 5 y 8 es isósceles |
+| Perímetro | El largo del borde de una figura | Rectángulo de 3 por 5: $2\cdot3+2\cdot5=16$ |
+| Área | Cuánta superficie cubre, en unidades al cuadrado | Rectángulo de 3 por 5 cm: $15\ \text{cm}^2$ |
+| Base y altura | La altura es perpendicular a la base, no es el lado inclinado | Triángulo de base 6 y altura 4: área $\dfrac{6\cdot4}{2}=12$ |
+| Diagonal | Segmento que une dos vértices que no son vecinos | En un cuadrado de lado 1 mide $\sqrt2$ |
+| Paralelogramo, rombo, trapecio | Paralelogramo: dos pares de lados paralelos. Rombo: paralelogramo con los 4 lados iguales. Trapecio: un solo par de lados paralelos, sus bases $B$ y $b$ | Trapecio de bases 8 y 4 y altura 3: área $\dfrac{(8+4)\cdot3}{2}=18$ |
+| Circunferencia y círculo | Circunferencia es el borde, círculo es la región de adentro | El largo de la circunferencia es $2\pi r$, el área del círculo es $\pi r^2$ |
+| Radio $r$ y diámetro | Radio: del centro al borde. Diámetro: de borde a borde pasando por el centro, el doble del radio | Diámetro 10, radio 5 |
+| $\pi$ (pi) | Cuántas veces cabe el diámetro en el largo de la circunferencia | $\pi\approx3{,}14$ |
+| Cara, arista, vértice | Cara: cada superficie plana de un cuerpo. Arista: el borde donde se juntan dos caras. Vértice: la esquina | Un cubo tiene 6 caras, 12 aristas y 8 vértices |
+| Área de superficie | La suma de las áreas de todas las caras: cuánto material se necesita | Cubo de arista 2: $6\cdot2^2=24$ |
+| Volumen | Cuánto cabe, en unidades al cubo | Cubo de arista 2 cm: $2^3=8\ \text{cm}^3$ |
+| Manto | La superficie curva del cilindro, desenrollada es un rectángulo | Radio 1 y altura 5: $2\pi\cdot1\cdot5=10\pi$ |
+| Vector $\vec v$ | Flecha que indica un desplazamiento $(a,b)$ | $\vec v=(3,-1)$: 3 a la derecha y 1 abajo |
+| Módulo $\lvert\vec v\rvert$ | El largo del vector | $\lvert(3,4)\rvert=\sqrt{9+16}=5$ |
+| Isometría | Transformación que mueve una figura sin cambiar su forma ni su tamaño | Traslación, reflexión y rotación |
+| Imagen $P'$ | Dónde queda el punto $P$ después de transformarlo. $P'$ se lee "P prima" | Trasladar $P=(1,2)$ según $(3,0)$ da $P'=(4,2)$ |
+| Reflexión (simetría) | Imagen de espejo respecto de una recta | $(2,5)$ reflejado en el eje $X$ es $(2,-5)$ |
+| Rotación | Giro en torno a un punto. Positiva es en sentido antihorario, contrario a las agujas del reloj | $(1,0)$ rotado $90^\circ$ en torno al origen es $(0,1)$ |
+| Semejanza | Misma forma y distinto tamaño: ángulos iguales y lados proporcionales | Los triángulos de lados 3, 4, 5 y 6, 8, 10 |
+| Razón de semejanza $k$ | Cuántas veces más grande es una figura que la otra | De 3, 4, 5 a 6, 8, 10 es $k=2$ |
+| Transversal | Recta que corta a otras rectas | En Thales, las dos rectas que cortan a las paralelas |
+| Escala $1:n$ | 1 unidad del dibujo son $n$ unidades reales | En $1:100$, 1 cm del plano es 1 m real |
+| Homotecia | Ampliar o reducir una figura desde un punto, el centro $O$, con razón $k$ | Centro en el origen y $k=2$: $(1,3)$ va a $(2,6)$ |
+| $\alpha$ (alfa) | Letra griega que se usa para nombrar ángulos | $\alpha=30^\circ$ |
+| Cateto opuesto y adyacente | Opuesto: el cateto que está frente al ángulo. Adyacente: el cateto que toca al ángulo | En el triángulo 3, 4, 5, mirando desde el ángulo frente al 3, el opuesto es 3 y el adyacente es 4 |
+| Seno, coseno, tangente ($\sin$, $\cos$, $\tan$) | Razones entre los lados de un triángulo rectángulo, mirando desde un ángulo | En el mismo triángulo, $\sin\alpha=\dfrac35$ |
+| Ángulos notables | $30^\circ$, $45^\circ$ y $60^\circ$, cuyas razones se saben de memoria | $\sin30^\circ=\dfrac12$ |
+| Ángulo de elevación y de depresión | Elevación: mirando hacia arriba desde la horizontal. Depresión: mirando hacia abajo | Desde el suelo hacia la punta de un árbol es elevación |
+| Cuerda | Segmento que une dos puntos de la circunferencia | El diámetro es la cuerda más larga |
+| Secante y tangente | Secante: recta que corta la circunferencia en dos puntos. Tangente: la toca en uno solo | Una regla apoyada en el borde de una moneda es tangente |
+| Arco | Trozo de circunferencia entre dos puntos | Un cuarto de circunferencia es un arco de $90^\circ$ |
+| Sector circular | Trozo de círculo entre dos radios, como una porción de pizza | Sector de $90^\circ$ y radio 2: área $\pi\cdot2^2\cdot\dfrac{90}{360}=\pi$ |
+| Ángulo del centro e inscrito | Del centro: vértice en el centro. Inscrito: vértice sobre la circunferencia | Sobre el mismo arco, si el del centro mide $80^\circ$ el inscrito mide $40^\circ$ |
+| Esfera y semiesfera | Esfera es una pelota, semiesfera es la mitad | Radio 3: volumen $\dfrac43\pi\cdot3^3=36\pi$ |
+| Punto medio | El punto justo a la mitad de un segmento | Entre $(0,0)$ y $(4,6)$ es $(2,3)$ |
+| Distancia entre dos puntos | El largo del segmento que los une | Entre $(0,0)$ y $(3,4)$ es 5 |
+
 </details>
 
 ---
@@ -2994,7 +3182,7 @@ $$
 | $A$ o $B$ | $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ |
 | $A$ o $B$, sin casos en común (excluyentes) | $P(A\cup B)=P(A)+P(B)$ |
 | $A$ y $B$, uno no afecta al otro (independientes) | $P(A\cap B)=P(A)\cdot P(B)$ |
-| Varias etapas | Árbol: multiplica a lo largo de cada rama, suma las ramas que sirven |
+| Varias etapas | Árbol: multiplica a lo largo de cada rama, suma las ramas que sirven. Dos del mismo color, sin reposición, de 3 rojas y 2 azules: $\dfrac35\cdot\dfrac24+\dfrac25\cdot\dfrac14=\dfrac25$ |
 
 La resta de la regla aditiva quita los casos que se contaron dos veces.
 
@@ -3564,6 +3752,50 @@ De menos a más difícil, con la misma escala de ayuda. Lo marcado (M2) es solo 
 
 </details>
 
+## 5.14. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| Dato | Cada valor observado | Las notas 4,5; 6,0 y 5,2 son 3 datos |
+| $n$ | El total de datos | 25 hogares encuestados: $n=25$ |
+| Frecuencia absoluta $f$ | Cuántas veces aparece un valor | 7 hogares tienen 0 mascotas: $f=7$ |
+| Frecuencia relativa $f_r$ | La frecuencia dividida por el total | $\dfrac{7}{25}=0{,}28$, o sea 28% |
+| Frecuencia acumulada $F$ | Cuántos datos hay hasta ese valor, incluido | 7 hogares con 0 mascotas y 10 con 1: hasta 1 hay $F=17$ |
+| Promedio (media) $\bar x$ | La suma de los datos dividida por cuántos son. $\bar x$ se lee "x barra" | 4, 5 y 9: $\bar x=\dfrac{18}{3}=6$ |
+| Intervalo y marca de clase | Datos agrupados en tramos. La marca de clase es el punto medio del tramo | En $[150,160[$ la marca es 155 |
+| Mediana | El dato del medio con los datos ordenados, es $Q_2$ | 3, 7, 8, 10, 15: la mediana es 8 |
+| Cuartiles $Q_1$, $Q_2$, $Q_3$ | Los valores que cortan los datos ordenados en 4 partes con el 25% cada una | $Q_1$ deja el 25% de los datos en o bajo él |
+| Percentil $P_k$ | El valor que deja el $k\%$ de los datos en o bajo él | Estar en el $P_{90}$ es tener al 90% en o bajo ti |
+| Posición | El lugar de un dato en la lista ordenada, no su valor | En 3, 7, 8, el dato en la posición 2 es 7 |
+| Rango | Máximo menos mínimo | Datos de 3 a 15: rango 12 |
+| Rango intercuartil | $Q_3-Q_1$, el ancho de la caja | $Q_1=5$ y $Q_3=12$: rango intercuartil 7 |
+| Diagrama de cajón y bigotes | El dibujo con mínimo, $Q_1$, $Q_2$, $Q_3$ y máximo. Los bigotes son las líneas del mínimo a $Q_1$ y de $Q_3$ al máximo | Cada bigote tiene el 25% de los datos |
+| Dispersión | Qué tan separados están los datos | 5, 5, 5 no tiene dispersión, 1, 5, 9 sí |
+| Varianza $\sigma^2$ | El promedio de las distancias al promedio, al cuadrado | 2, 4, 4, 4, 5, 5, 7, 9: $\sigma^2=4$ |
+| Desviación estándar $\sigma$ (sigma) | La raíz de la varianza, en las mismas unidades que los datos | Si $\sigma^2=4$, $\sigma=2$ |
+| Experimento aleatorio | Algo cuyo resultado depende del azar | Lanzar un dado |
+| Casos posibles (espacio muestral) | Todos los resultados que pueden salir | Un dado: 1, 2, 3, 4, 5, 6, son 6 casos |
+| Evento (suceso) | Los resultados que te interesan | "Sale par" es el evento 2, 4, 6 |
+| Casos favorables | Los resultados que cumplen el evento | "Sale par" tiene 3 casos favorables |
+| Probabilidad $P(A)$ | Casos favorables sobre casos posibles, va de 0 a 1 | $P(\text{par})=\dfrac36=\dfrac12$ |
+| Complemento ($\text{no }A$) | Lo contrario del evento | El complemento de "al menos una cara" es "ninguna cara" |
+| $A\cup B$ ("A o B") | Pasa $A$, pasa $B$ o pasan los dos | Par o mayor que 4: 2, 4, 5, 6 |
+| $A\cap B$ ("A y B") | Pasan los dos a la vez | Par y mayor que 4: solo el 6 |
+| Excluyentes | Eventos que no pueden pasar a la vez | Sacar 1 y sacar 6 en un mismo lanzamiento |
+| Independientes | Que pase uno no cambia la probabilidad del otro | Dos lanzamientos de una moneda |
+| Con y sin reposición | Con: se devuelve lo que se sacó antes de volver a sacar. Sin: no se devuelve y el total baja | 3 rojas y 2 azules sin reposición: la segunda se saca de entre 4 |
+| Diagrama de árbol | Dibujo de las etapas, con la probabilidad de cada una en su rama | Ver 5.6 |
+| Probabilidad condicional $P(A\mid B)$ | Probabilidad de $A$ sabiendo que ya pasó $B$. Se lee "A dado B" | En la tabla de 5.8, $P(\text{deporte}\mid\text{mujer})=\dfrac{45}{100}$ |
+| Factorial $n!$ | Multiplicar desde $n$ bajando hasta 1 | $4!=4\cdot3\cdot2\cdot1=24$ |
+| Permutación | Un ordenamiento, importa el orden | 3 libros en fila: $3!=6$ formas |
+| Combinación $\dbinom nk$ | Grupos de $k$ elegidos entre $n$, sin importar el orden. Se lee "n sobre k" | Parejas entre 4 personas: $\dbinom42=6$ |
+| Modelo binomial | Repetir $n$ veces un intento con éxito o fracaso, siempre con la misma probabilidad de éxito $p$ | 4 preguntas al azar con 4 alternativas: $n=4$, $p=\dfrac14$ |
+| Éxito y fracaso | Los dos resultados de cada intento, éxito es lo que se cuenta | Acertar una pregunta es un éxito |
+| Valor esperado | Cuántos éxitos se esperan en promedio, $n\cdot p$ | $4\cdot\dfrac14=1$ acierto |
+| Distribución normal | Datos con forma de campana alrededor del promedio | Las estaturas de un grupo |
+| $\mu$ (mu) | El promedio de una distribución normal | $\mu=170$ cm |
+| $z$ y $Z$ | $z$ dice a cuántas desviaciones del promedio está un valor. $Z$ es la normal estándar, con promedio 0 y desviación 1 | 178 cm con $\mu=170$ y $\sigma=8$: $z=1$ |
+
 </details>
 
 ---
@@ -3798,5 +4030,539 @@ Todas son de Suficiencia de Datos, se responde con A, B, C, D o E. La ayuda dism
 8. D, con (1) $y=2x+1$, con (2) dos puntos determinan la recta $y=3x$
 
 </details>
+
+## 6.6. Glosario
+
+| Término | Qué es | Ejemplo |
+|---|---|---|
+| M1 y M2 | M1 es la prueba obligatoria. M2 es electiva, la piden las carreras científicas | Ver 6.1 |
+| Cuadernillo | El folleto con las preguntas, su primera página fija las convenciones | Ver 6.2 |
+| Enunciado | El texto de la pregunta con sus datos | "Un polerón de \$25.000 tiene 30% de descuento..." |
+| Alternativas | Las opciones de respuesta | A, B, C y D, y E en algunas de M2 |
+| Figura indicativa | Un dibujo que no está a escala, no se mide | Si un ángulo se ve recto pero el enunciado no lo dice, no puedes suponer que mide $90^\circ$ |
+| Dado común | 6 caras numeradas del 1 al 6, todas igual de probables | $P(\text{sale }3)=\dfrac16$ |
+| Habilidad | Lo que mide la pregunta: resolver problemas, modelar, representar o argumentar | "¿Cuál afirmación es verdadera?" es argumentar |
+| Afirmación | Una frase que puede ser verdadera o falsa | "La suma de dos irracionales es irracional" es falsa |
+| Suficiencia de Datos | Pregunta de M2 que no pide la respuesta, solo decidir si los datos (1) y (2) alcanzan para obtenerla | Ver 6.4 |
+| "Basta" ("es suficiente") | Que con ese dato sale un único valor | Saber que $x^2=9$ no basta para conocer $x$: puede ser 3 o $-3$ |
+
+</details>
+
+---
+
+<details>
+<summary>
+
+# 7. FORMULARIO {#formulario}
+
+</summary>
+
+Todas las tablas y fórmulas de los temas 1 a 5, copiadas de cada sección. El número indica dónde está la explicación con ejemplos.
+
+## 7.1. Números
+
+**1.1. Enteros y racionales**
+
+| Operación | Regla |
+|---|---|
+| Suma de fracciones | Igualar denominadores: $\dfrac{a}{b}+\dfrac{c}{d}=\dfrac{ad+bc}{bd}$ |
+| Producto | Numerador por numerador, denominador por denominador: $\dfrac23\cdot\dfrac45=\dfrac{8}{15}$ |
+| División | Multiplicar por el inverso: $\dfrac{a}{b}:\dfrac{c}{d}=\dfrac{a}{b}\cdot\dfrac{d}{c}$ |
+| Comparar | Igualar denominadores, o pasar a decimal: $\dfrac34=\dfrac{21}{28}$ y $\dfrac57=\dfrac{20}{28}$, así que $\dfrac34>\dfrac57$ |
+| Decimal periódico | $0{,}\overline{ab}=\dfrac{ab}{99}$ |
+| Decimal semiperiódico | $0{,}a\overline{b}=\dfrac{ab-a}{90}$: todo menos lo que no se repite, sobre un 9 por cifra periódica y un 0 por cifra no periódica |
+
+**1.2. Porcentaje**
+
+| Situación | Cálculo |
+|---|---|
+| $p\%$ de $x$ | $\dfrac{p}{100}\cdot x$ |
+| Subir $p\%$ | $x\cdot\left(1+\dfrac{p}{100}\right)$, subir 19% es multiplicar por $1{,}19$ |
+| Bajar $p\%$ | $x\cdot\left(1-\dfrac{p}{100}\right)$, bajar 30% es multiplicar por $0{,}7$ |
+| Cambios sucesivos | Multiplicar los factores: subir 10% y después bajar 20% es $x\cdot1{,}1\cdot0{,}8=x\cdot0{,}88$, termina 12% más barato |
+| Qué porcentaje es $a$ de $b$ | $\dfrac{a}{b}\cdot100$ |
+| Variación porcentual | $\dfrac{\text{nuevo}-\text{original}}{\text{original}}\cdot100$ |
+| Volver al original | Dividir por el factor: si con 15% de descuento pagaste \$34.000, el precio original es $\dfrac{34.000}{0{,}85}=40.000$ |
+
+El IVA en Chile es 19%: $\text{total}=\text{neto}\cdot1{,}19$, y por lo tanto $\text{neto}=\dfrac{\text{total}}{1{,}19}$.
+
+**1.3. Potencias**
+
+| Propiedad | Ejemplo |
+|---|---|
+| $a^m\cdot a^n=a^{m+n}$ | $2^3\cdot2^4=2^7$ |
+| $\dfrac{a^m}{a^n}=a^{m-n}$ | $\dfrac{5^6}{5^2}=5^4$ |
+| $(a^m)^n=a^{m\cdot n}$ | $(3^2)^3=3^6$ |
+| $(a\cdot b)^n=a^n\cdot b^n$ | $(2\cdot5)^3=2^3\cdot5^3$ |
+| $a^0=1$ | $7^0=1$ |
+| $a^{-n}=\dfrac{1}{a^n}$ | $2^{-3}=\dfrac{1}{8}$ |
+| $\left(\dfrac{a}{b}\right)^{-n}=\left(\dfrac{b}{a}\right)^{n}$ | $\left(\dfrac{2}{3}\right)^{-2}=\dfrac{9}{4}$ |
+| $a^{\frac{m}{n}}=\sqrt[n]{a^m}$ | $8^{\frac{2}{3}}=\left(\sqrt[3]{8}\right)^2=4$ |
+
+**1.4. Raíces enésimas**
+
+| Propiedad | Ejemplo |
+|---|---|
+| $\sqrt[n]{a\cdot b}=\sqrt[n]{a}\cdot\sqrt[n]{b}$ | $\sqrt{72}=\sqrt{36}\cdot\sqrt2=6\sqrt2$ |
+| $\sqrt[n]{\dfrac{a}{b}}=\dfrac{\sqrt[n]{a}}{\sqrt[n]{b}}$ | $\sqrt{\dfrac{9}{25}}=\dfrac{3}{5}$ |
+| $\sqrt[n]{a^m}=a^{\frac{m}{n}}$ | $\sqrt[3]{2^6}=2^2$ |
+| $\sqrt[m]{\sqrt[n]{a}}=\sqrt[mn]{a}$ | $\sqrt{\sqrt[3]{64}}=\sqrt[6]{64}=2$ |
+
+| Denominador | Multiplica arriba y abajo por |
+|---|---|
+| $\sqrt a$ | $\sqrt a$ |
+| $\sqrt a-b$ o $\sqrt a+b$ | El conjugado, $\sqrt a+b$ o $\sqrt a-b$, porque $(\sqrt a-b)(\sqrt a+b)=a-b^2$ |
+
+**1.5. Números reales (M2)**
+
+| Operación | Resultado |
+|---|---|
+| Racional distinto de 0 por irracional | Siempre irracional: $3\sqrt2$ |
+| Racional más irracional | Siempre irracional: $1+\sqrt2$ |
+| Irracional más irracional | Depende: $\sqrt2+(-\sqrt2)=0$ es racional |
+| Irracional por irracional | Depende: $\sqrt2\cdot\sqrt8=4$ es racional |
+
+**1.6. Matemática financiera (M2)**
+
+| Tipo | Fórmula | Idea |
+|---|---|---|
+| Interés simple | $M=C(1+i\cdot n)$ | El interés se calcula siempre sobre el capital inicial |
+| Interés compuesto | $M=C(1+i)^n$ | El interés de cada período se suma al capital y también genera interés |
+| Cuota fija | $\text{cuota}=\dfrac{C\cdot i}{1-(1+i)^{-n}}$ | Crédito pagado en $n$ cuotas iguales |
+| Costo total | $n\cdot\text{cuota}$ | Lo que se paga en total, los intereses son $n\cdot\text{cuota}-C$ |
+
+**1.7. Logaritmos (M2)**
+
+$$
+\log_b a=c\iff b^c=a,\qquad b>0,\ b\neq1,\ a>0
+$$
+
+| Propiedad | Viene de |
+|---|---|
+| $\log_b 1=0$, $\ \log_b b=1$ | $b^0=1$, $\ b^1=b$ |
+| $\log(x\cdot y)=\log x+\log y$ | Multiplicar potencias suma exponentes |
+| $\log\left(\dfrac{x}{y}\right)=\log x-\log y$ | Dividir potencias resta exponentes |
+| $\log(x^n)=n\log x$ | Potencia de potencia multiplica exponentes |
+| $\log\sqrt[n]{x}=\dfrac{1}{n}\log x$ | Es el caso $x^{\frac{1}{n}}$ |
+| $\log_b a=\dfrac{\log a}{\log b}$ | Cambio de base, para usar la calculadora |
+
+## 7.2. Álgebra
+
+**2.1. Expresiones algebraicas**
+
+| Producto | Desarrollo | Nombre |
+|---|---|---|
+| $(a+b)^2$ | $a^2+2ab+b^2$ | Cuadrado de binomio |
+| $(a-b)^2$ | $a^2-2ab+b^2$ | Cuadrado de binomio |
+| $(a+b)(a-b)$ | $a^2-b^2$ | Suma por diferencia |
+| $(x+a)(x+b)$ | $x^2+(a+b)x+ab$ | Binomios con término común |
+| $(a+b)^3$ | $a^3+3a^2b+3ab^2+b^3$ | Cubo de binomio |
+| $(a-b)^3$ | $a^3-3a^2b+3ab^2-b^3$ | Cubo de binomio |
+
+**2.2. Proporcionalidad**
+
+| | Directa | Inversa |
+|---|---|---|
+| Qué es constante | El cociente $\dfrac{y}{x}=k$ | El producto $x\cdot y=k$ |
+| Fórmula | $y=kx$ | $y=\dfrac{k}{x}$ |
+| Si $x$ se duplica | $y$ se duplica | $y$ se reduce a la mitad |
+| Gráfico | Recta que pasa por el origen | Hipérbola, nunca toca los ejes |
+| Ejemplos | Kilos y precio, horas y sueldo | Obreros y días, velocidad y tiempo |
+
+**2.3. Ecuaciones lineales**
+
+| Enunciado | Expresión |
+|---|---|
+| El doble de un número | $2x$ |
+| La mitad de un número | $\dfrac{x}{2}$ |
+| Un número excede a otro en 5 | $x=y+5$ |
+| Tres números consecutivos | $x,\ x+1,\ x+2$ |
+| Tres pares consecutivos | $2n,\ 2n+2,\ 2n+4$ |
+| La edad hace 4 años, en 6 años | $x-4$, $x+6$ |
+| El 20% de un número | $0{,}2x$ |
+
+**2.4. Inecuaciones lineales**
+
+| Desigualdad | Intervalo | En la recta |
+|---|---|---|
+| $x<a$ | $]-\infty,a[$ | Punto abierto en $a$, hacia la izquierda |
+| $x\le a$ | $]-\infty,a]$ | Punto cerrado en $a$, hacia la izquierda |
+| $x>a$ | $]a,+\infty[$ | Punto abierto en $a$, hacia la derecha |
+| $a<x\le b$ | $]a,b]$ | Tramo entre $a$ (abierto) y $b$ (cerrado) |
+
+**2.5. Sistemas de ecuaciones 2x2**
+
+| Método | Úsalo cuando | Idea |
+|---|---|---|
+| Sustitución | Una incógnita tiene coeficiente 1 | Despeja esa y reemplázala en la otra ecuación: de $x+2y=7$ sale $x=7-2y$ |
+| Igualación | Ambas ecuaciones ya están despejadas para la misma letra | Iguala los dos despejes: $y=2x+1$ e $y=-x+7$ dan $2x+1=-x+7$ |
+| Reducción | En cualquier otro caso | Multiplica para que una letra tenga coeficientes opuestos y suma: en $x+2y=5$ y $3x-y=1$, la segunda por 2 es $6x-2y=2$, y al sumar queda $7x=7$ |
+
+**2.6. Cantidad de soluciones de un sistema (M2)**
+
+$$
+\begin{cases}
+ax+by=c\\
+dx+ey=f
+\end{cases}
+$$
+
+| Comparación | Rectas | Soluciones |
+|---|---|---|
+| $\dfrac{a}{d}\neq\dfrac{b}{e}$ | Se cortan | Una única solución |
+| $\dfrac{a}{d}=\dfrac{b}{e}\neq\dfrac{c}{f}$ | Paralelas distintas | Ninguna |
+| $\dfrac{a}{d}=\dfrac{b}{e}=\dfrac{c}{f}$ | La misma recta | Infinitas |
+
+## 7.3. Funciones
+
+**3.1. Función lineal y afín**
+
+$$
+\boxed{f(x)=mx+n}
+$$
+
+| Lo que ves | Lo que significa |
+|---|---|
+| $m>0$ | La recta sube de izquierda a derecha |
+| $m<0$ | La recta baja |
+| $m=0$ | Recta horizontal, $f$ constante |
+| $\lvert m\rvert$ más grande | Recta más empinada |
+| $n>0$ / $n<0$ | Corta el eje $Y$ sobre / bajo el origen |
+
+$$
+m=\frac{y_2-y_1}{x_2-x_1}
+$$
+
+**3.2. Ecuación de segundo grado**
+
+| Forma | Método | Ejemplo |
+|---|---|---|
+| Falta $c$: $ax^2+bx=0$ | Factoriza $x$: $x(ax+b)=0$ | $x^2-3x=0\Rightarrow x=0,\ x=3$ |
+| Falta $b$: $ax^2+c=0$ | Despeja $x^2$ y saca raíz con $\pm$ | $x^2-9=0\Rightarrow x=\pm3$ |
+| Factorizable a simple vista | Dos números que sumen $-b$ y multipliquen $c$ (con $a=1$) | $x^2-5x+6=(x-2)(x-3)$ |
+| Cualquier otra | Fórmula general | La de abajo |
+
+$$
+\boxed{x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}}
+$$
+
+| $\Delta$ | Soluciones reales | La parábola |
+|---|---|---|
+| $\Delta>0$ | Dos distintas | Corta el eje $X$ en dos puntos |
+| $\Delta=0$ | Una (repetida) | Toca el eje $X$ en el vértice |
+| $\Delta<0$ | Ninguna | No toca el eje $X$ |
+
+$$
+x_1+x_2=-\frac{b}{a},\qquad x_1\cdot x_2=\frac{c}{a}
+$$
+
+**3.3. Función cuadrática: gráfico y parámetros**
+
+| Parámetro | Qué decide | Por qué |
+|---|---|---|
+| $a>0$ | Abre hacia arriba, el vértice es un mínimo | Para $x$ grande manda $ax^2$, positivo |
+| $a<0$ | Abre hacia abajo, el vértice es un máximo | $ax^2$ se vuelve muy negativo |
+| $\lvert a\rvert$ grande | Parábola más angosta | Crece más rápido |
+| $c$ | Corta el eje $Y$ en $(0,c)$ | $f(0)=c$ |
+| $b$ junto con $a$ | Lado del eje de simetría | $x_v=-\dfrac{b}{2a}$ |
+| $\Delta$ | Cuántas veces corta el eje $X$ | Ver 3.2 |
+
+| Punto | Cómo se calcula |
+|---|---|
+| Vértice | $x_v=-\dfrac{b}{2a}$, luego $y_v=f(x_v)$ |
+| Eje de simetría | La recta vertical $x=x_v$ |
+| Ceros (corte con eje $X$) | Resuelve $f(x)=0$ |
+| Corte con eje $Y$ | $(0,c)$ |
+| Recorrido | $[y_v,+\infty[$ si $a>0$, $]-\infty,y_v]$ si $a<0$ |
+
+**3.4. Problemas de máximo y mínimo**
+
+1. Escribe la cantidad a optimizar como función de una sola variable.
+2. Calcula $x_v=-\dfrac{b}{2a}$: es **dónde** ocurre el óptimo.
+3. Calcula $f(x_v)$: es **cuánto** vale el óptimo.
+4. Lee bien qué pregunta: el tiempo, la altura, la medida o el área.
+
+**3.5. Función potencia (M2)**
+
+| $f(x)=ax^n$, $n$ natural | Forma del gráfico |
+|---|---|
+| $n$ par ($x^2,x^4$) | Forma de U, simétrica respecto del eje $Y$, nunca negativa si $a>0$ |
+| $n$ impar ($x^3,x^5$) | Forma de S, pasa por el origen, negativa para $x<0$ si $a>0$ |
+| $a<0$ | El mismo gráfico reflejado respecto del eje $X$ |
+
+**3.6. Función exponencial y logarítmica (M2)**
+
+$$
+\boxed{f(t)=a\cdot b^{t}}
+$$
+
+| | $b>1$ | $0<b<1$ |
+|---|---|---|
+| Comportamiento | Crece | Decrece |
+| Corte con eje $Y$ | $(0,a)$ | $(0,a)$ |
+| Asíntota | El eje $X$ hacia la izquierda | El eje $X$ hacia la derecha |
+| Recorrido ($a>0$) | $]0,+\infty[$ | $]0,+\infty[$ |
+
+**Logarítmica:** $g(x)=\log_b x$ es la inversa de $b^x$, su gráfico es el de $b^x$ reflejado en la recta $y=x$. Dominio $]0,+\infty[$, pasa por $(1,0)$, el eje $Y$ es asíntota. En la PAES, $\log$ sin base es base 10.
+
+**3.7. Funciones seno y coseno (M2)**
+
+| $x$ | $0$ | $90^\circ=\frac{\pi}{2}$ | $180^\circ=\pi$ | $270^\circ=\frac{3\pi}{2}$ | $360^\circ=2\pi$ |
+|---|---|---|---|---|---|
+| $\operatorname{sen}x$ | 0 | 1 | 0 | $-1$ | 0 |
+| $\cos x$ | 1 | 0 | $-1$ | 0 | 1 |
+
+Para $f(x)=a\operatorname{sen}(bx)+d$ o $f(x)=a\cos(bx)+d$:
+
+| Parámetro | Efecto en el gráfico |
+|---|---|
+| $\lvert a\rvert$ | **Amplitud**: cuánto sube y baja respecto del centro |
+| $b$ | **Período** $\dfrac{2\pi}{b}$: tiempo de una oscilación completa |
+| $d$ | Línea central: el máximo es $d+\lvert a\rvert$, el mínimo $d-\lvert a\rvert$ |
+| $a<0$ | Gráfico invertido: el coseno parte en su mínimo |
+
+## 7.4. Geometría
+
+**4.1. Teorema de Pitágoras**
+
+$$
+\boxed{a^2+b^2=c^2}
+$$
+
+$c$ es la hipotenusa: el lado opuesto al ángulo recto, siempre el más largo. $a$ y $b$ son los catetos.
+
+| Trío | Múltiplos que aparecen |
+|---|---|
+| $3,\ 4,\ 5$ | $6,8,10$ · $9,12,15$ · $1{,}5;\ 2;\ 2{,}5$ |
+| $5,\ 12,\ 13$ | $10,24,26$ |
+| $8,\ 15,\ 17$ | $16,30,34$ |
+| $7,\ 24,\ 25$ | |
+
+**4.2. Perímetro y área de figuras planas**
+
+| Figura | Área | Perímetro |
+|---|---|---|
+| Triángulo | $\dfrac{b\cdot h}{2}$ | suma de lados |
+| Rectángulo | $a\cdot b$ | $2a+2b$ |
+| Paralelogramo | $b\cdot h$, con $h$ la altura, no el lado inclinado | $2a+2b$ |
+| Rombo | $\dfrac{d_1\cdot d_2}{2}$ | $4a$ |
+| Trapecio | $\dfrac{(B+b)\cdot h}{2}$ | suma de lados |
+| Círculo | $\pi r^2$ | $2\pi r$ |
+
+**4.3. Cuerpos geométricos: cubo, paralelepípedo y cilindro**
+
+| Cuerpo | Área de superficie | Volumen |
+|---|---|---|
+| Cubo de arista $a$ | $6a^2$ | $a^3$ |
+| Paralelepípedo $a\times b\times c$ | $2(ab+bc+ac)$ | $a\cdot b\cdot c$ |
+| Cilindro de radio $r$ y altura $h$ | $\underbrace{2\pi r^2}_{\text{tapas}}+\underbrace{2\pi rh}_{\text{manto}}$ | $\pi r^2h$ |
+
+**4.4. Vectores y transformaciones isométricas**
+
+| Transformación | Imagen de $(x,y)$ |
+|---|---|
+| Traslación según $\vec v=(a,b)$ | $(x+a,\ y+b)$ |
+| Reflexión respecto al eje $X$ | $(x,\ -y)$ |
+| Reflexión respecto al eje $Y$ | $(-x,\ y)$ |
+| Reflexión respecto a la recta $y=x$ | $(y,\ x)$ |
+| Rotación de $90^\circ$ respecto al origen | $(-y,\ x)$ |
+| Rotación de $180^\circ$ respecto al origen | $(-x,\ -y)$ |
+| Rotación de $270^\circ$ respecto al origen | $(y,\ -x)$ |
+
+**4.5. Semejanza, Thales y escalas**
+
+| Criterio | Qué se comprueba |
+|---|---|
+| AA | Dos ángulos iguales |
+| LLL | Los tres pares de lados en la misma razón |
+| LAL | Dos pares de lados en la misma razón y el ángulo entre ellos igual |
+
+| Magnitud | Se multiplica por |
+|---|---|
+| Lados, perímetros, alturas | $k$ |
+| Áreas | $k^2$ |
+| Volúmenes | $k^3$ |
+
+**Thales:** rectas paralelas que cortan a dos transversales generan segmentos proporcionales. El caso típico es la sombra: el sol llega con el mismo ángulo a todos los objetos, así que objeto y sombra forman triángulos semejantes.
+
+**Escala** $1:n$: 1 unidad en el dibujo son $n$ unidades reales. En un mapa $1:50.000$, 1 cm son 50.000 cm, o sea 500 m.
+
+**4.6. Homotecia (M2)**
+
+$$
+P'=O+k\,(P-O)
+$$
+
+| Razón | Efecto |
+|---|---|
+| $k>1$ | Amplía, mismo lado del centro |
+| $0<k<1$ | Reduce, mismo lado del centro |
+| $k<0$ | La imagen queda al otro lado del centro, invertida |
+| $k=-1$ | Igual a una rotación de $180^\circ$ en torno a $O$ |
+
+**4.7. Razones trigonométricas (M2)**
+
+| Razón | Definición |
+|---|---|
+| $\sin\alpha$ | $\dfrac{\text{cateto opuesto}}{\text{hipotenusa}}$ |
+| $\cos\alpha$ | $\dfrac{\text{cateto adyacente}}{\text{hipotenusa}}$ |
+| $\tan\alpha$ | $\dfrac{\text{cateto opuesto}}{\text{cateto adyacente}}=\dfrac{\sin\alpha}{\cos\alpha}$ |
+
+| $\alpha$ | $\sin\alpha$ | $\cos\alpha$ | $\tan\alpha$ |
+|---|---|---|---|
+| $30^\circ$ | $\dfrac12$ | $\dfrac{\sqrt3}{2}$ | $\dfrac{\sqrt3}{3}$ |
+| $45^\circ$ | $\dfrac{\sqrt2}{2}$ | $\dfrac{\sqrt2}{2}$ | $1$ |
+| $60^\circ$ | $\dfrac{\sqrt3}{2}$ | $\dfrac12$ | $\sqrt3$ |
+
+**4.8. Relaciones métricas en la circunferencia (M2)**
+
+| Situación | Consecuencia |
+|---|---|
+| Inscrito y del centro sobre el mismo arco | inscrito $=\dfrac{\text{del centro}}{2}$ |
+| Dos inscritos sobre el mismo arco | Son iguales |
+| Inscrito que abarca un diámetro | Mide $90^\circ$ |
+| Cuadrilátero inscrito | Ángulos opuestos suman $180^\circ$ |
+| Tangente en un punto | Es perpendicular al radio en ese punto |
+
+| Caso | Relación |
+|---|---|
+| Dos cuerdas $AB$ y $CD$ se cortan en $P$ dentro | $PA\cdot PB=PC\cdot PD$ |
+| Dos secantes desde $P$ fuera | $PA\cdot PB=PC\cdot PD$, con $PA$ y $PC$ los trozos externos y $PB$, $PD$ las secantes completas |
+| Tangente $PT$ y secante desde $P$ fuera | $PT^2=PA\cdot PB$ |
+
+**4.9. Esfera (M2)**
+
+| | Fórmula |
+|---|---|
+| Área de la superficie | $4\pi r^2$ |
+| Volumen | $\dfrac43\pi r^3$ |
+| Semiesfera, área curva | $2\pi r^2$ |
+
+**4.10. Rectas en el plano (M2)**
+
+| Concepto | Fórmula |
+|---|---|
+| Pendiente entre $(x_1,y_1)$ y $(x_2,y_2)$ | $m=\dfrac{y_2-y_1}{x_2-x_1}$ |
+| Punto-pendiente | $y-y_1=m(x-x_1)$ |
+| Ecuación principal | $y=mx+n$, $n$ es el corte con el eje $Y$ |
+| Ecuación general | $ax+by+c=0$, con $m=-\dfrac ab$ |
+| Paralelas | $m_1=m_2$ |
+| Perpendiculares | $m_1\cdot m_2=-1$ |
+| Distancia | $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$ |
+| Punto medio | $\left(\dfrac{x_1+x_2}{2},\ \dfrac{y_1+y_2}{2}\right)$ |
+
+## 7.5. Probabilidad y estadística
+
+**5.1. Tablas de frecuencia y promedio**
+
+| Columna | Qué cuenta | Cómo se calcula |
+|---|---|---|
+| Frecuencia absoluta $f$ | Cuántos datos tienen ese valor | Contar |
+| Frecuencia relativa $f_r$ | Qué fracción del total son | $f_r=\dfrac{f}{n}$, por 100 si la piden en % |
+| Frecuencia acumulada $F$ | Cuántos datos hay hasta ese valor | Sumar las $f$ de arriba hacia abajo |
+
+$$
+\bar x=\frac{x_1f_1+x_2f_2+\dots+x_kf_k}{n}
+$$
+
+**5.2. Qué gráfico usar**
+
+| Gráfico | Sirve para | Se lee |
+|---|---|---|
+| Barras | Categorías o valores sueltos (deporte favorito, n° de hermanos) | La altura es la frecuencia |
+| Circular | Partes de un todo | El ángulo es $f_r\cdot360^\circ$ |
+| Histograma | Datos continuos en intervalos (estaturas, tiempos) | Barras pegadas, una por intervalo |
+| Línea | Cambio en el tiempo | La pendiente muestra si sube o baja |
+| Cajón | Distribución y comparación de grupos | Ver 5.4 |
+
+**5.3. Cuartiles y percentiles**
+
+$$
+Q_1=P_{25},\qquad Q_2=P_{50}=\text{mediana},\qquad Q_3=P_{75}
+$$
+
+1. Ordena los datos de menor a mayor.
+2. Calcula la posición $\dfrac{k\cdot n}{100}$.
+3. Si no es entero, sube al entero siguiente y ese dato es $P_k$.
+4. Si es entero, $P_k$ es el promedio del dato en esa posición y el siguiente.
+
+**5.4. Diagrama de cajón**
+
+| Tramo | Contiene |
+|---|---|
+| Bigote izquierdo, de mínimo a $Q_1$ | 25 % |
+| Caja, de $Q_1$ a $Q_3$ | 50 % central |
+| Bigote derecho, de $Q_3$ a máximo | 25 % |
+
+Rango $=\text{máx}-\text{mín}$. Rango intercuartil $=Q_3-Q_1$, el ancho de la caja: cuanto más ancha, más dispersos los datos centrales.
+
+**5.5. Probabilidad: casos favorables y complemento**
+
+$$
+P(A)=\frac{\text{casos favorables}}{\text{casos posibles}}
+\qquad
+P(\text{no }A)=1-P(A)
+$$
+
+**5.6. Regla aditiva, regla multiplicativa y árboles**
+
+| Pregunta | Regla |
+|---|---|
+| $A$ o $B$ | $P(A\cup B)=P(A)+P(B)-P(A\cap B)$ |
+| $A$ o $B$, sin casos en común (excluyentes) | $P(A\cup B)=P(A)+P(B)$ |
+| $A$ y $B$, uno no afecta al otro (independientes) | $P(A\cap B)=P(A)\cdot P(B)$ |
+| Varias etapas | Árbol: multiplica a lo largo de cada rama, suma las ramas que sirven. Dos del mismo color, sin reposición, de 3 rojas y 2 azules: $\dfrac35\cdot\dfrac24+\dfrac25\cdot\dfrac14=\dfrac25$ |
+
+**5.7. Medidas de dispersión (M2)**
+
+$$
+\sigma^2=\frac{(x_1-\bar x)^2+\dots+(x_n-\bar x)^2}{n},
+\qquad
+\sigma=\sqrt{\sigma^2}
+$$
+
+| Si a todos los datos | El promedio | La desviación estándar | La varianza |
+|---|---|---|---|
+| Les sumas $c$ | Suma $c$ | No cambia | No cambia |
+| Los multiplicas por $c$ | Se multiplica por $c$ | Se multiplica por $\lvert c\rvert$ | Se multiplica por $c^2$ |
+
+**5.8. Probabilidad condicional (M2)**
+
+$$
+P(A\mid B)=\frac{P(A\cap B)}{P(B)}
+$$
+
+**5.9. Permutaciones y combinaciones (M2)**
+
+| Situación | Fórmula | Ejemplo |
+|---|---|---|
+| Etapas independientes | Multiplica las opciones de cada etapa | Clave de 4 dígitos: $10^4$ |
+| Ordenar $n$ objetos distintos | $n!$ | 5 libros en fila: $120$ |
+| Elegir $k$ de $n$, importa el orden | $\dfrac{n!}{(n-k)!}$ | Oro, plata y bronce entre 8: $336$ |
+| Elegir $k$ de $n$, no importa el orden | $\dbinom nk=\dfrac{n!}{k!\,(n-k)!}$ | Comité de 3 entre 8: $56$ |
+| Ordenar con objetos repetidos | $\dfrac{n!}{a!\,b!\cdots}$ | Anagramas de PAPA: $\dfrac{4!}{2!\,2!}=6$ |
+
+**5.10. Modelo binomial (M2)**
+
+$$
+P(X=k)=\binom nk\,p^k\,(1-p)^{n-k}
+$$
+
+**5.11. Distribución normal (M2)**
+
+$$
+z=\frac{x-\mu}{\sigma}
+$$
+
+| Piden | Calcula |
+|---|---|
+| $P(Z\le z)$ | Directo de la tabla |
+| $P(Z>z)$ | $1-P(Z\le z)$ |
+| $P(Z\le -z)$ | $1-P(Z\le z)$ |
+| $P(a\le Z\le b)$ | $P(Z\le b)-P(Z\le a)$ |
+
+| $z$ | 0,5 | 1 | 1,5 | 2 | 2,5 | 3 |
+|---|---|---|---|---|---|---|
+| $P(Z\le z)$ | 0,691 | 0,841 | 0,933 | 0,977 | 0,994 | 0,999 |
 
 </details>
