@@ -176,6 +176,11 @@ th {
   border-bottom: 4px solid var(--pink);
 }
 
+/* Uppercase would turn math symbols into others (x into X, σ into Σ) */
+th .katex {
+  text-transform: none;
+}
+
 /* Column divider as an inset shadow so it stops above the pink rule */
 th + th {
   box-shadow: inset 2px 0 0 var(--bg);
